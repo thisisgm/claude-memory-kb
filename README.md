@@ -87,7 +87,7 @@ the index and the link graph, but still have to carry valid top-level frontmatte
 
 ## Install
 
-No packaging, no dependencies. Copy three files:
+No packaging, no dependencies. Copy three files (plus two optional slash commands):
 
 ```bash
 mkdir -p ~/.claude/kb
@@ -497,6 +497,6 @@ fence being adopted as a document heading, an apostrophe-bearing value losing it
 every pass, a parenthesised `(CLAUDE.md)` inside a description being harvested as a ghost
 index entry, a legacy-log converter that would have eaten sub-bullets.
 
-## Licence
+## License
 
 MIT. See [LICENSE](LICENSE).

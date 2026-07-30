@@ -84,8 +84,10 @@ KB is going stale.
 
 ## Rules
 
-- Never hand-edit `MEMORY.md` or `index.md`; they are generated. Edit the fact files, then
-  `heal`.
+- Never hand-edit fact *content* in `MEMORY.md` or `index.md`; they are generated from the
+  fact files. Edit the fact files, then `heal`. The one exception: a title you edit in the
+  index is read back and preserved across regeneration, unless the fact file declares its
+  own `title:`, which always wins.
 - `name` == filename slug. Links use slugs. Dates are absolute ISO (`2026-07-30`), never
   "last week".
 - One fact per file. If a file needs the word "also", it is probably two facts.
